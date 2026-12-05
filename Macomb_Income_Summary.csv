@@ -1,0 +1,4 @@
+Income_Group,size,mean,median,min,max
+High Income,118,100621.54237288136,95167.0,73542.0,175375.0
+Low Income,118,60339.22881355932,62286.5,37239.0,73295.0
+Missing,8,,,,
