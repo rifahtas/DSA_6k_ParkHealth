@@ -7,7 +7,7 @@ Tapashi Das · Sonya Golden · Ilija Jaksic · Rifah Tasniya · Angela Zaitouna
 
 ## Interactive Research Dashboard
 
-**Website:** Pending publication.
+**Website:** [View Interactive Research Dashboard](https://rifahtas.github.io/DSA_6k_ParkHealth/)
 
 <!-- Website URL placeholder: replace with the published GitHub Pages link. -->
 
