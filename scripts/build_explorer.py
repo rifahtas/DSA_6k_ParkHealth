@@ -10,7 +10,7 @@ from branca.element import Element
 from folium.plugins import Fullscreen
 from pathlib import Path
 
-output_dir = Path("visualizations")
+output_dir = Path("visualizations/interactive")
 output_dir.mkdir(exist_ok=True)
 
 # ==========================================
@@ -18,12 +18,12 @@ output_dir.mkdir(exist_ok=True)
 # ==========================================
 
 data = pd.read_csv(
-    "Wayne_County_Merged_Data.csv",
+    "data/integrated/Wayne_County_Merged_Data.csv",
     dtype={"GEOID": str}
 )
 
 counties = gpd.read_file(
-    "zip://geographic_data/cb_2024_us_county_500k.zip"
+    "zip://data/geographic/cb_2024_us_county_500k.zip"
 )
 
 michigan = counties.loc[
@@ -36,7 +36,7 @@ michigan["Study_Area"] = (
 )
 
 boundaries = gpd.read_file(
-    "zip://geographic_data/tl_2024_26_tract.zip"
+    "zip://data/geographic/tl_2024_26_tract.zip"
 )
 
 wayne = boundaries.loc[
@@ -53,7 +53,7 @@ map_data = wayne.merge(
 )
 
 municipalities = gpd.read_file(
-    "zip://geographic_data/tl_2024_26_cousub.zip"
+    "zip://data/geographic/tl_2024_26_cousub.zip"
 )
 
 municipalities = municipalities.loc[
